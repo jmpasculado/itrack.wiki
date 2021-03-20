@@ -7,14 +7,14 @@
 
 # Credentials for access:
 ## God Mode
-Username: root
-Password: password
+* Username: root
+* Password: password
 ## Sales
-Username: alex
-Password: lifeson
+* Username: alex
+* Password: lifeson
 ## Warehousing
-Username: geddy
-Password: lee
+* Username: geddy
+* Password: lee
 ## Financing
-Username: neil
-Password: peart
+* Username: neil
+* Password: peart
